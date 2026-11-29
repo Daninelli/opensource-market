@@ -7,7 +7,7 @@
   "category_slug": "tool",
   "subcategory": "设计工具",
   "subcategory_slug": "design",
-  "license": "MIT",
+  "license": "GPL-3.0",
   "license_category": "open",
   "archived": false,
   "tech_stack": [
@@ -15,7 +15,7 @@
   ],
   "deploy_type": "依赖库",
   "platform": "github",
-  "updated_at": "2026-11-26T16:55:20Z",
+  "updated_at": "2026-11-29T10:00:39Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/ahujasid/mcp-for-blender/zip/refs/heads/main",
@@ -26,5 +26,13 @@
   "pin_note": null,
   "submitted_by": null,
   "gitee": null,
-  "changes": []
+  "changes": [
+    {
+      "date": "2026-11-29",
+      "repo": "ahujasid/mcp-for-blender",
+      "type": "license",
+      "from": "MIT",
+      "to": "GPL-3.0"
+    }
+  ]
 }

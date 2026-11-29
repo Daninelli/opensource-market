@@ -1,7 +1,14 @@
 {
   "note": "由 tools/track-changes.mjs 自动维护；只追加变动记录，不重新计算历史",
-  "updated_at": "2026-11-28T11:45:26.411Z",
+  "updated_at": "2026-11-29T11:56:42.228Z",
   "events": [
+    {
+      "date": "2026-11-29",
+      "repo": "ahujasid/mcp-for-blender",
+      "type": "license",
+      "from": "MIT",
+      "to": "GPL-3.0"
+    },
     {
       "date": "2026-11-28",
       "repo": "p-e-w/heretic",
@@ -6299,7 +6306,7 @@
       "archived": false
     },
     "ahujasid/mcp-for-blender": {
-      "license": "MIT",
+      "license": "GPL-3.0",
       "pinned": false,
       "pin_label": null,
       "archived": false
