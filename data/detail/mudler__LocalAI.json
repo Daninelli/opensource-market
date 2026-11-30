@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-11-29T11:12:37Z",
+  "updated_at": "2026-11-30T12:21:05Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/mudler/LocalAI/zip/refs/heads/master",

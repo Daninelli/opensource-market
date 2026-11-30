@@ -17,7 +17,7 @@
   ],
   "deploy_type": "二进制 / 命令行 / 源码",
   "platform": "github",
-  "updated_at": "2026-11-28T16:24:48Z",
+  "updated_at": "2026-11-29T14:30:33Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/pgbackrest/pgbackrest/zip/refs/heads/main",

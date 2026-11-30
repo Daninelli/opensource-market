@@ -16,7 +16,7 @@
   ],
   "deploy_type": "依赖库",
   "platform": "github",
-  "updated_at": "2026-11-28T20:49:54Z",
+  "updated_at": "2026-11-30T12:06:04Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/python-visualization/folium/zip/refs/heads/main",

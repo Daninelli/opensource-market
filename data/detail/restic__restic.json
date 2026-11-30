@@ -15,7 +15,7 @@
   ],
   "deploy_type": "二进制",
   "platform": "github",
-  "updated_at": "2026-11-28T19:53:44Z",
+  "updated_at": "2026-11-29T14:45:53Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/restic/restic/zip/refs/heads/master",

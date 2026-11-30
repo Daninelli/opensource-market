@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-11-29T10:12:56Z",
+  "updated_at": "2026-11-30T13:37:26Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "dev",
   "download_url": "https://codeload.github.com/coleam00/Archon/zip/refs/heads/dev",
