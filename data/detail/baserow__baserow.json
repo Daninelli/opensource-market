@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-11-30T13:05:52Z",
+  "updated_at": "2026-12-01T20:37:34Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "develop",
   "download_url": "https://codeload.github.com/baserow/baserow/zip/refs/heads/develop",

@@ -15,7 +15,7 @@
   ],
   "deploy_type": "依赖库 / Docker 部署",
   "platform": "github",
-  "updated_at": "2026-11-30T13:19:02Z",
+  "updated_at": "2026-12-01T21:00:17Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/NangoHQ/nango/zip/refs/heads/master",

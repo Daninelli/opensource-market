@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-09-01T14:12:12Z",
+  "updated_at": "2026-12-01T18:45:16Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/ItzCrazyKns/Vane/zip/refs/heads/master",
