@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 二进制",
   "platform": "github",
-  "updated_at": "2026-12-01T12:57:58Z",
+  "updated_at": "2026-12-02T02:46:05Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/taosdata/TDengine/zip/refs/heads/main",

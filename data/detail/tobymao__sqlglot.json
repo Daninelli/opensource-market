@@ -15,7 +15,7 @@
   ],
   "deploy_type": "依赖库",
   "platform": "github",
-  "updated_at": "2026-12-01T20:35:44Z",
+  "updated_at": "2026-12-02T22:37:49Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/tobymao/sqlglot/zip/refs/heads/main",

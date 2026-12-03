@@ -16,7 +16,7 @@
   ],
   "deploy_type": "命令行 / 依赖库",
   "platform": "github",
-  "updated_at": "2026-12-01T17:35:22Z",
+  "updated_at": "2026-12-02T23:38:05Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/commitizen/cz-cli/zip/refs/heads/master",
