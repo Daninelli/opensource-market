@@ -17,10 +17,10 @@
   ],
   "deploy_type": "客户端 / 桌面应用",
   "platform": "github",
-  "updated_at": "2026-12-02T19:24:03Z",
+  "updated_at": "2026-12-04T03:49:32Z",
   "added_at": "2026-11-23T19:12:41+08:00",
-  "default_branch": "mcp",
-  "download_url": "https://codeload.github.com/kunkundi/crossdesk/zip/refs/heads/mcp",
+  "default_branch": "dev",
+  "download_url": "https://codeload.github.com/kunkundi/crossdesk/zip/refs/heads/dev",
   "release": {
     "tag": "v1.7.6-20261112",
     "name": "Release v1.7.6-20261112",

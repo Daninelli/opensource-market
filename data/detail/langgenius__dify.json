@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-03T02:12:18Z",
+  "updated_at": "2026-12-04T04:06:03Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/langgenius/dify/zip/refs/heads/main",

@@ -16,7 +16,7 @@
   ],
   "deploy_type": "命令行 / 依赖库",
   "platform": "github",
-  "updated_at": "2026-12-03T02:08:28Z",
+  "updated_at": "2026-12-04T04:07:33Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/dbt-labs/dbt/zip/refs/heads/main",

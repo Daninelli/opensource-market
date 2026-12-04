@@ -15,7 +15,7 @@
   ],
   "deploy_type": "依赖库 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-02T13:04:18Z",
+  "updated_at": "2026-12-04T04:16:07Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/agentscope-ai/agentscope/zip/refs/heads/main",

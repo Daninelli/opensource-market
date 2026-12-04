@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-02T22:13:51Z",
+  "updated_at": "2026-12-04T04:06:40Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/netalertx/NetAlertX/zip/refs/heads/main",

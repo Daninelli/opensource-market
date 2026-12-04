@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-04-09T15:27:37Z",
+  "updated_at": "2026-12-04T02:40:45Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/YaoFANGUK/video-subtitle-extractor/zip/refs/heads/main",
