@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-03T20:45:21Z",
+  "updated_at": "2026-12-04T22:45:07Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/freeCodeCamp/devdocs/zip/refs/heads/main",

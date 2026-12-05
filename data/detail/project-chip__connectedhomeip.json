@@ -18,7 +18,7 @@
   ],
   "deploy_type": "源码 / 依赖库",
   "platform": "github",
-  "updated_at": "2026-12-04T04:02:47Z",
+  "updated_at": "2026-12-05T11:55:08Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/project-chip/connectedhomeip/zip/refs/heads/master",
