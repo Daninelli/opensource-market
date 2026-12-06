@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-05T11:42:03Z",
+  "updated_at": "2026-12-06T11:35:38Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/flexprice/flexprice/zip/refs/heads/main",

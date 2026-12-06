@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-05T02:41:14Z",
+  "updated_at": "2026-12-06T10:45:02Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/casdoor/casdoor/zip/refs/heads/master",

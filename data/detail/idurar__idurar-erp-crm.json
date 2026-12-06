@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署 / 传统部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-05T08:37:25Z",
+  "updated_at": "2026-12-06T00:01:03Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/idurar/idurar-erp-crm/zip/refs/heads/master",

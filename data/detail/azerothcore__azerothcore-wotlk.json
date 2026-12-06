@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-05T11:49:52Z",
+  "updated_at": "2026-12-06T01:54:53Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/azerothcore/azerothcore-wotlk/zip/refs/heads/master",
