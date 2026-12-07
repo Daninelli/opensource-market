@@ -16,7 +16,7 @@
   ],
   "deploy_type": "依赖库",
   "platform": "github",
-  "updated_at": "2026-12-04T17:02:01Z",
+  "updated_at": "2026-12-07T06:18:07Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/akka/akka-core/zip/refs/heads/main",

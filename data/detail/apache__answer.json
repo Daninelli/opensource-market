@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-02T06:48:10Z",
+  "updated_at": "2026-12-07T10:01:21Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/apache/answer/zip/refs/heads/main",
