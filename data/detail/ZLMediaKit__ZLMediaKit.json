@@ -15,7 +15,7 @@
   ],
   "deploy_type": "二进制 / Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-07T03:43:19Z",
+  "updated_at": "2026-12-08T07:28:02Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/ZLMediaKit/ZLMediaKit/zip/refs/heads/master",

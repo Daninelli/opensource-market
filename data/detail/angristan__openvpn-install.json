@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-07T12:04:35Z",
+  "updated_at": "2026-12-08T08:36:09Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/angristan/openvpn-install/zip/refs/heads/master",

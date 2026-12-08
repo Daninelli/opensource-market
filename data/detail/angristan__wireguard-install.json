@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 源码",
   "platform": "github",
-  "updated_at": "2026-05-02T15:59:41Z",
+  "updated_at": "2026-12-08T08:19:36Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/angristan/wireguard-install/zip/refs/heads/master",

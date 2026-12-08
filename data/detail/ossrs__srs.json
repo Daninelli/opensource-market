@@ -17,7 +17,7 @@
   ],
   "deploy_type": "自托管服务 / Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-07T02:40:25Z",
+  "updated_at": "2026-12-07T20:56:49Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "develop",
   "download_url": "https://codeload.github.com/ossrs/srs/zip/refs/heads/develop",

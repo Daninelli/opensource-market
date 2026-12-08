@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-06T14:26:46Z",
+  "updated_at": "2026-12-07T19:27:42Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/janeczku/calibre-web/zip/refs/heads/master",

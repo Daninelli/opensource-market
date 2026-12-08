@@ -15,7 +15,7 @@
   ],
   "deploy_type": "二进制 / Docker",
   "platform": "github",
-  "updated_at": "2026-12-07T11:21:57Z",
+  "updated_at": "2026-12-08T13:59:10Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/prometheus/prometheus/zip/refs/heads/main",

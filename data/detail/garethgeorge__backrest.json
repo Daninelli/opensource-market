@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-07T13:18:34Z",
+  "updated_at": "2026-12-08T09:49:49Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/garethgeorge/backrest/zip/refs/heads/main",
