@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker / 传统部署",
   "platform": "github",
-  "updated_at": "2026-12-08T14:05:46Z",
+  "updated_at": "2026-12-09T15:09:39Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "develop",
   "download_url": "https://codeload.github.com/PrestaShop/PrestaShop/zip/refs/heads/develop",

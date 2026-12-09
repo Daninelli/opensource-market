@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码 / 命令行",
   "platform": "github",
-  "updated_at": "2026-12-06T02:40:12Z",
+  "updated_at": "2026-12-09T04:38:21Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/JoeanAmier/XHS-Downloader/zip/refs/heads/master",

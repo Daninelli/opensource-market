@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 传统部署",
   "platform": "github",
-  "updated_at": "2026-12-08T12:33:47Z",
+  "updated_at": "2026-12-09T11:35:48Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/chef/chef/zip/refs/heads/main",

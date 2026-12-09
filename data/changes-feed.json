@@ -1,10 +1,20 @@
 {
   "note": "由 tools/build-changes-feed.mjs 自动生成；只含变动事件，不含状态快照",
-  "generated_at": "2026-12-08T14:25:49.696Z",
+  "generated_at": "2026-12-09T16:43:03.869Z",
   "monitored": 1717,
-  "since": "2026-12-08",
-  "total": 24,
+  "since": "2026-12-09",
+  "total": 25,
   "items": [
+    {
+      "date": "2026-12-09",
+      "repo": "TabbyML/tabby",
+      "name": "tabby",
+      "category": "工具",
+      "category_slug": "tool",
+      "type": "archived",
+      "from": null,
+      "to": null
+    },
     {
       "date": "2026-12-07",
       "repo": "RightNow-AI/openfang",

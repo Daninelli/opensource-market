@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 二进制",
   "platform": "github",
-  "updated_at": "2026-11-25T04:13:57Z",
+  "updated_at": "2026-12-09T04:11:55Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/gitleaks/gitleaks/zip/refs/heads/master",

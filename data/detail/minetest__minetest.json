@@ -16,7 +16,7 @@
   ],
   "deploy_type": "客户端 + 服务端",
   "platform": "github",
-  "updated_at": "2026-12-07T16:31:12Z",
+  "updated_at": "2026-12-09T16:24:34Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/minetest/minetest/zip/refs/heads/master",

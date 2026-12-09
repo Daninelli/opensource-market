@@ -17,7 +17,7 @@
   ],
   "deploy_type": "命令行 / 依赖库",
   "platform": "github",
-  "updated_at": "2026-12-08T07:41:53Z",
+  "updated_at": "2026-12-09T09:38:13Z",
   "added_at": "2026-11-10T22:11:08+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/vercel-labs/agent-desktop/zip/refs/heads/main",

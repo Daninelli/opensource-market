@@ -9,7 +9,7 @@
   "subcategory_slug": "agent",
   "license": "NOASSERTION",
   "license_category": "unknown",
-  "archived": false,
+  "archived": true,
   "tech_stack": [
     "Rust",
     "TypeScript"
@@ -58,5 +58,11 @@
   "pin_note": null,
   "submitted_by": null,
   "gitee": null,
-  "changes": []
+  "changes": [
+    {
+      "date": "2026-12-09",
+      "repo": "TabbyML/tabby",
+      "type": "archived"
+    }
+  ]
 }

@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-08T11:44:29Z",
+  "updated_at": "2026-12-09T15:52:03Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "release",
   "download_url": "https://codeload.github.com/appsmithorg/appsmith/zip/refs/heads/release",

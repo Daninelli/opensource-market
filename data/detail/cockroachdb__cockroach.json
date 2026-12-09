@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 二进制 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-07T18:15:43Z",
+  "updated_at": "2026-12-09T16:18:50Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/cockroachdb/cockroach/zip/refs/heads/master",

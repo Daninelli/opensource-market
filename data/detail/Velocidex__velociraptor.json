@@ -17,7 +17,7 @@
   ],
   "deploy_type": "二进制 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-07T06:06:57Z",
+  "updated_at": "2026-12-09T11:00:15Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/Velocidex/velociraptor/zip/refs/heads/master",
