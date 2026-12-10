@@ -16,7 +16,7 @@
   ],
   "deploy_type": "命令行",
   "platform": "github",
-  "updated_at": "2026-12-09T16:15:29Z",
+  "updated_at": "2026-12-10T18:02:35Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/openai/codex/zip/refs/heads/main",

@@ -16,7 +16,7 @@
   ],
   "deploy_type": "依赖库 / 命令行",
   "platform": "github",
-  "updated_at": "2026-12-09T05:36:00Z",
+  "updated_at": "2026-12-10T13:02:50Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "dev",
   "download_url": "https://codeload.github.com/tauri-apps/tauri/zip/refs/heads/dev",

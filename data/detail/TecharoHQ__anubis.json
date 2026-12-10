@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-07T00:40:28Z",
+  "updated_at": "2026-12-10T17:29:08Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/TecharoHQ/anubis/zip/refs/heads/main",

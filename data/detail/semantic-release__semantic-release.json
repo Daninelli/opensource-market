@@ -17,7 +17,7 @@
   ],
   "deploy_type": "命令行",
   "platform": "github",
-  "updated_at": "2026-12-07T17:20:21Z",
+  "updated_at": "2026-12-10T04:05:14Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/semantic-release/semantic-release/zip/refs/heads/master",

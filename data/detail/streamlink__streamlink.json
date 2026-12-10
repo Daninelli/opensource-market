@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 依赖库",
   "platform": "github",
-  "updated_at": "2026-12-08T23:33:56Z",
+  "updated_at": "2026-12-10T16:31:43Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/streamlink/streamlink/zip/refs/heads/master",

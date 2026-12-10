@@ -16,10 +16,10 @@
   ],
   "deploy_type": "Docker 部署 / 二进制",
   "platform": "github",
-  "updated_at": "2026-12-08T12:54:09Z",
+  "updated_at": "2026-12-10T11:50:24Z",
   "added_at": "2026-10-19T23:57:19+08:00",
-  "default_branch": "2026.10",
-  "download_url": "https://codeload.github.com/neo4j/neo4j/zip/refs/heads/2026.10",
+  "default_branch": "release/2026.11",
+  "download_url": "https://codeload.github.com/neo4j/neo4j/zip/refs/heads/release%2F2026.11",
   "release": {
     "tag": "3.2.0-alpha08",
     "name": "3.2.0-alpha08",

@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-09T09:28:38Z",
+  "updated_at": "2026-12-10T05:58:51Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/mickael-kerjean/filestash/zip/refs/heads/master",
