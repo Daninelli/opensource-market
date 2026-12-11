@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-10T17:45:36Z",
+  "updated_at": "2026-12-11T10:53:48Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "dev-v3",
   "download_url": "https://codeload.github.com/dataease/dataease/zip/refs/heads/dev-v3",

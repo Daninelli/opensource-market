@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-10T15:48:34Z",
+  "updated_at": "2026-12-11T15:09:57Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/go-vikunja/vikunja/zip/refs/heads/main",

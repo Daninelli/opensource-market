@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-06T21:22:43Z",
+  "updated_at": "2026-12-11T07:32:12Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/srbhr/Resume-Matcher/zip/refs/heads/main",

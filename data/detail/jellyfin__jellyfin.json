@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker / 二进制",
   "platform": "github",
-  "updated_at": "2026-12-09T16:45:06Z",
+  "updated_at": "2026-12-11T16:31:35Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/jellyfin/jellyfin/zip/refs/heads/master",

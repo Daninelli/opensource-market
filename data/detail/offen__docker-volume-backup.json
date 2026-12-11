@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-09T06:50:19Z",
+  "updated_at": "2026-12-11T11:44:32Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/offen/docker-volume-backup/zip/refs/heads/main",

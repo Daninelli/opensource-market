@@ -17,7 +17,7 @@
   ],
   "deploy_type": "源码 / Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-09T10:10:07Z",
+  "updated_at": "2026-12-11T13:44:24Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/harry0703/MoneyPrinterTurbo/zip/refs/heads/main",

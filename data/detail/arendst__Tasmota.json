@@ -17,7 +17,7 @@
   ],
   "deploy_type": "二进制",
   "platform": "github",
-  "updated_at": "2026-12-10T16:31:13Z",
+  "updated_at": "2026-12-11T17:50:51Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "development",
   "download_url": "https://codeload.github.com/arendst/Tasmota/zip/refs/heads/development",

@@ -16,7 +16,7 @@
   ],
   "deploy_type": "传统部署 / Docker",
   "platform": "github",
-  "updated_at": "2026-12-10T17:21:03Z",
+  "updated_at": "2026-12-11T18:36:26Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/chamilo/chamilo-lms/zip/refs/heads/master",

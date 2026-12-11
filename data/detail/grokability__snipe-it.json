@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 传统部署",
   "platform": "github",
-  "updated_at": "2026-12-10T13:19:49Z",
+  "updated_at": "2026-12-10T23:58:38Z",
   "added_at": "2026-10-19T14:45:00.000Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/grokability/snipe-it/zip/refs/heads/master",

@@ -16,7 +16,7 @@
   ],
   "deploy_type": "命令行 / Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-10T18:02:46Z",
+  "updated_at": "2026-12-11T19:20:03Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/lexmount/moli/zip/refs/heads/main",

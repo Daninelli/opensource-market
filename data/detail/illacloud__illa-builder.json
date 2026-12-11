@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-03T02:20:35Z",
+  "updated_at": "2026-12-11T01:39:59Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "beta",
   "download_url": "https://codeload.github.com/illacloud/illa-builder/zip/refs/heads/beta",

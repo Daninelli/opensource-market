@@ -15,7 +15,7 @@
   ],
   "deploy_type": "二进制 / Docker",
   "platform": "github",
-  "updated_at": "2026-12-10T09:18:52Z",
+  "updated_at": "2026-12-11T08:46:00Z",
   "added_at": "2026-10-18T00:20:44+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/syncthing/syncthing/zip/refs/heads/main",

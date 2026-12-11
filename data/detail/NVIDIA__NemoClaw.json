@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-10T18:01:52Z",
+  "updated_at": "2026-12-11T19:19:11Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "v1",
   "download_url": "https://codeload.github.com/NVIDIA/NemoClaw/zip/refs/heads/v1",

@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-09T19:13:57Z",
+  "updated_at": "2026-12-11T17:44:34Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/calesthio/OpenMontage/zip/refs/heads/main",
