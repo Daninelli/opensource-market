@@ -18,10 +18,10 @@
   ],
   "deploy_type": "依赖库 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-11T12:51:21Z",
+  "updated_at": "2026-12-12T18:09:53Z",
   "added_at": "2026-10-19T12:18:42.273Z",
-  "default_branch": "4.x",
-  "download_url": "https://codeload.github.com/filamentphp/filament/zip/refs/heads/4.x",
+  "default_branch": "5.x",
+  "download_url": "https://codeload.github.com/filamentphp/filament/zip/refs/heads/5.x",
   "release": {
     "tag": "v5.12.0",
     "name": "v5.12.0",
