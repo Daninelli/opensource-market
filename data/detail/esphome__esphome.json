@@ -16,7 +16,7 @@
   ],
   "deploy_type": "源码 / Docker",
   "platform": "github",
-  "updated_at": "2026-12-12T18:00:54Z",
+  "updated_at": "2026-12-13T17:20:37Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "dev",
   "download_url": "https://codeload.github.com/esphome/esphome/zip/refs/heads/dev",

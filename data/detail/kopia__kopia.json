@@ -15,7 +15,7 @@
   ],
   "deploy_type": "客户端 / Docker",
   "platform": "github",
-  "updated_at": "2026-12-12T05:11:23Z",
+  "updated_at": "2026-12-13T12:23:35Z",
   "added_at": "2026-10-19T14:45:00.000Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/kopia/kopia/zip/refs/heads/master",

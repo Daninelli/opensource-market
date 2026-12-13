@@ -15,7 +15,7 @@
   ],
   "deploy_type": "客户端 / Docker",
   "platform": "github",
-  "updated_at": "2026-12-12T18:04:14Z",
+  "updated_at": "2026-12-13T17:39:15Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "canary",
   "download_url": "https://codeload.github.com/toeverything/AFFiNE/zip/refs/heads/canary",
