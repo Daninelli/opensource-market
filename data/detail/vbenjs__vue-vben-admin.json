@@ -18,7 +18,7 @@
   ],
   "deploy_type": "前端源码",
   "platform": "github",
-  "updated_at": "2026-12-11T19:43:35Z",
+  "updated_at": "2026-12-14T07:36:50Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/vbenjs/vue-vben-admin/zip/refs/heads/main",

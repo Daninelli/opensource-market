@@ -15,7 +15,7 @@
   ],
   "deploy_type": "二进制 / Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-12T08:22:44Z",
+  "updated_at": "2026-12-14T14:38:46Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/hashicorp/consul/zip/refs/heads/main",

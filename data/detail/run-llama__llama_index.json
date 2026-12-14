@@ -15,7 +15,7 @@
   ],
   "deploy_type": "源码",
   "platform": "github",
-  "updated_at": "2026-12-12T12:27:39Z",
+  "updated_at": "2026-12-14T18:11:20Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/run-llama/llama_index/zip/refs/heads/main",

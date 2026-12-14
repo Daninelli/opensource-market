@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-13T14:07:21Z",
+  "updated_at": "2026-12-14T19:04:19Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "develop",
   "download_url": "https://codeload.github.com/ever-co/ever-demand/zip/refs/heads/develop",

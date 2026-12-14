@@ -1,7 +1,14 @@
 {
   "note": "由 tools/track-changes.mjs 自动维护；只追加变动记录，不重新计算历史",
-  "updated_at": "2026-12-09T16:43:03.812Z",
+  "updated_at": "2026-12-14T19:14:01.784Z",
   "events": [
+    {
+      "date": "2026-12-14",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "type": "license",
+      "from": "Apache-2.0",
+      "to": "BSD-3-Clause"
+    },
     {
       "date": "2026-12-09",
       "repo": "TabbyML/tabby",
@@ -4978,7 +4985,7 @@
       "archived": false
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "license": "Apache-2.0",
+      "license": "BSD-3-Clause",
       "pinned": false,
       "pin_label": null,
       "archived": false

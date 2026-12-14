@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-13T13:37:14Z",
+  "updated_at": "2026-12-14T18:54:38Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/vendurehq/vendure/zip/refs/heads/master",

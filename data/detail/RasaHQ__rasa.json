@@ -17,7 +17,7 @@
   ],
   "deploy_type": "源码 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-07-24T07:39:04Z",
+  "updated_at": "2026-12-13T19:38:21Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "3.6.x",
   "download_url": "https://codeload.github.com/RasaHQ/rasa/zip/refs/heads/3.6.x",

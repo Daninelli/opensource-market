@@ -7,7 +7,7 @@
   "category_slug": "tool",
   "subcategory": "开发工具",
   "subcategory_slug": "devtools",
-  "license": "Apache-2.0",
+  "license": "BSD-3-Clause",
   "license_category": "open",
   "archived": false,
   "tech_stack": [
@@ -16,7 +16,7 @@
   ],
   "deploy_type": "依赖库 / 命令行",
   "platform": "github",
-  "updated_at": "2026-12-11T17:44:21Z",
+  "updated_at": "2026-12-14T10:00:19Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/ChromeDevTools/chrome-devtools-mcp/zip/refs/heads/main",
@@ -32,5 +32,13 @@
   "pin_note": null,
   "submitted_by": null,
   "gitee": null,
-  "changes": []
+  "changes": [
+    {
+      "date": "2026-12-14",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "type": "license",
+      "from": "Apache-2.0",
+      "to": "BSD-3-Clause"
+    }
+  ]
 }
