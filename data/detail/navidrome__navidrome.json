@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker / 二进制",
   "platform": "github",
-  "updated_at": "2026-12-14T13:05:05Z",
+  "updated_at": "2026-12-15T22:55:33Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/navidrome/navidrome/zip/refs/heads/master",
