@@ -16,7 +16,7 @@
   ],
   "deploy_type": "依赖库 / 命令行",
   "platform": "github",
-  "updated_at": "2026-12-12T19:37:47Z",
+  "updated_at": "2026-12-16T14:21:49Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/javascript-obfuscator/javascript-obfuscator/zip/refs/heads/master",

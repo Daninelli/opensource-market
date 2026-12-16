@@ -16,7 +16,7 @@
   ],
   "deploy_type": "镜像 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-15T21:50:52Z",
+  "updated_at": "2026-12-16T04:29:37Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/ublue-os/bazzite/zip/refs/heads/main",
