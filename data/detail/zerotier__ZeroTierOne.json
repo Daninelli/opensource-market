@@ -15,7 +15,7 @@
   ],
   "deploy_type": "客户端 / 二进制",
   "platform": "github",
-  "updated_at": "2026-09-03T17:04:55Z",
+  "updated_at": "2026-12-16T20:23:32Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "dev",
   "download_url": "https://codeload.github.com/zerotier/ZeroTierOne/zip/refs/heads/dev",

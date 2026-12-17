@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-15T06:15:47Z",
+  "updated_at": "2026-12-16T20:45:54Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/verdaccio/verdaccio/zip/refs/heads/master",

@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-15T17:53:09Z",
+  "updated_at": "2026-12-16T17:52:02Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/huginn/huginn/zip/refs/heads/master",

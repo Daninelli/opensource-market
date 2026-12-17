@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-16T07:23:32Z",
+  "updated_at": "2026-12-17T07:29:32Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/ghostfolio/ghostfolio/zip/refs/heads/main",

@@ -16,7 +16,7 @@
   ],
   "deploy_type": "命令行 / 依赖库",
   "platform": "github",
-  "updated_at": "2026-07-16T17:09:46Z",
+  "updated_at": "2026-12-16T23:41:32Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/conventional-changelog/standard-version/zip/refs/heads/master",
