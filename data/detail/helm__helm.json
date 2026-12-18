@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 二进制",
   "platform": "github",
-  "updated_at": "2026-12-16T22:36:47Z",
+  "updated_at": "2026-12-17T22:17:58Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/helm/helm/zip/refs/heads/main",

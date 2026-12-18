@@ -16,7 +16,7 @@
   ],
   "deploy_type": "源码",
   "platform": "github",
-  "updated_at": "2026-12-16T14:10:45Z",
+  "updated_at": "2026-12-17T12:50:39Z",
   "added_at": "2026-10-30T00:31:09+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/cloudflare/security-audit-skill/zip/refs/heads/main",
