@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-18T05:12:08Z",
+  "updated_at": "2026-12-19T04:23:09Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/hasura/graphql-engine/zip/refs/heads/master",
