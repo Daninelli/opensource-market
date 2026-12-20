@@ -17,7 +17,7 @@
   ],
   "deploy_type": "命令行 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-18T07:15:14Z",
+  "updated_at": "2026-12-20T08:20:31Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/beetbox/beets/zip/refs/heads/master",

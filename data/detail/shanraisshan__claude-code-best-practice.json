@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-19T06:33:21Z",
+  "updated_at": "2026-12-20T06:32:49Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/shanraisshan/claude-code-best-practice/zip/refs/heads/main",

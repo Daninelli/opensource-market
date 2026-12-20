@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-18T19:16:27Z",
+  "updated_at": "2026-12-19T19:38:16Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "next",
   "download_url": "https://codeload.github.com/webiny/webiny-js/zip/refs/heads/next",
