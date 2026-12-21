@@ -17,7 +17,7 @@
   ],
   "deploy_type": "传统部署 / Docker",
   "platform": "github",
-  "updated_at": "2026-12-18T11:41:34Z",
+  "updated_at": "2026-12-21T00:45:03Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "2.x",
   "download_url": "https://codeload.github.com/flarum/flarum/zip/refs/heads/2.x",

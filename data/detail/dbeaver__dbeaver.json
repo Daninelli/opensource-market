@@ -16,7 +16,7 @@
   ],
   "deploy_type": "客户端",
   "platform": "github",
-  "updated_at": "2026-12-19T20:48:32Z",
+  "updated_at": "2026-12-21T10:30:52Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "devel",
   "download_url": "https://codeload.github.com/dbeaver/dbeaver/zip/refs/heads/devel",

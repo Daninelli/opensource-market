@@ -15,7 +15,7 @@
   ],
   "deploy_type": "二进制",
   "platform": "github",
-  "updated_at": "2026-12-18T17:47:06Z",
+  "updated_at": "2026-12-21T10:24:11Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/VictoriaMetrics/VictoriaMetrics/zip/refs/heads/master",

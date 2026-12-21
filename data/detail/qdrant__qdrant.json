@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-19T12:42:24Z",
+  "updated_at": "2026-12-21T10:29:34Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/qdrant/qdrant/zip/refs/heads/master",

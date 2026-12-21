@@ -17,7 +17,7 @@
   ],
   "deploy_type": "依赖库",
   "platform": "github",
-  "updated_at": "2026-12-20T03:03:27Z",
+  "updated_at": "2026-12-21T09:59:56Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/puppeteer/puppeteer/zip/refs/heads/main",

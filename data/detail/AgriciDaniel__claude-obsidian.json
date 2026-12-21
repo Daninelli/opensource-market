@@ -16,7 +16,7 @@
   ],
   "deploy_type": "命令行 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-17T12:16:03Z",
+  "updated_at": "2026-12-20T22:22:20Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/AgriciDaniel/claude-obsidian/zip/refs/heads/main",
