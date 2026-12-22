@@ -1,6 +1,6 @@
 {
   "note": "由 tools/track-changes.mjs 自动维护；只追加变动记录，不重新计算历史",
-  "updated_at": "2026-12-14T19:14:01.784Z",
+  "updated_at": "2026-12-22T10:12:49.763Z",
   "events": [
     {
       "date": "2026-12-14",
@@ -7367,7 +7367,7 @@
       "archived": false
     },
     "corsairdev/corsair": {
-      "license": "NOASSERTION",
+      "license": "Apache-2.0",
       "pinned": false,
       "pin_label": null,
       "archived": false
