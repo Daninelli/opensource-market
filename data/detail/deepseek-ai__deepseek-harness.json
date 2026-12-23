@@ -17,7 +17,7 @@
   ],
   "deploy_type": "源码",
   "platform": "github",
-  "updated_at": "2026-12-17T11:51:47Z",
+  "updated_at": "2026-12-23T08:32:16Z",
   "added_at": "2026-10-18T10:17:41.839Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/deepseek-ai/deepseek-harness/zip/refs/heads/master",

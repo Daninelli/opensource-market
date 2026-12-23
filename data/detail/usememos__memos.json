@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker / 二进制",
   "platform": "github",
-  "updated_at": "2026-12-22T01:07:33Z",
+  "updated_at": "2026-12-23T01:44:09Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/usememos/memos/zip/refs/heads/main",

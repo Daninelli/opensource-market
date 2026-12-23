@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-14T23:45:51Z",
+  "updated_at": "2026-12-23T02:10:20Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/sissbruecker/linkding/zip/refs/heads/master",
