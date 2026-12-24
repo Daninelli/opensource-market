@@ -15,7 +15,7 @@
   ],
   "deploy_type": "前端源码",
   "platform": "github",
-  "updated_at": "2026-12-23T03:24:50Z",
+  "updated_at": "2026-12-24T06:59:36Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "develop",
   "download_url": "https://codeload.github.com/docsifyjs/docsify/zip/refs/heads/develop",

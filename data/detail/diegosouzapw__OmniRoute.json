@@ -16,10 +16,10 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-23T09:49:00Z",
+  "updated_at": "2026-12-24T10:18:21Z",
   "added_at": "2026-10-19T23:57:19+08:00",
-  "default_branch": "release/v3.8.56",
-  "download_url": "https://codeload.github.com/diegosouzapw/OmniRoute/zip/refs/heads/release%2Fv3.8.56",
+  "default_branch": "release/v3.8.57",
+  "download_url": "https://codeload.github.com/diegosouzapw/OmniRoute/zip/refs/heads/release%2Fv3.8.57",
   "release": {
     "tag": "v3.8.54",
     "name": "v3.8.54",
