@@ -1,6 +1,6 @@
 {
   "note": "由 tools/track-changes.mjs 自动维护；只追加变动记录，不重新计算历史",
-  "updated_at": "2026-12-23T09:58:55.430Z",
+  "updated_at": "2026-12-25T10:31:19.461Z",
   "events": [
     {
       "date": "2026-12-23",
@@ -8326,7 +8326,7 @@
       "archived": false
     },
     "EKKOLearnAI/ekko-studio": {
-      "license": "NOASSERTION",
+      "license": "MIT",
       "pinned": false,
       "pin_label": null,
       "archived": false

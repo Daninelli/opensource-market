@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署 / 传统部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-23T06:24:50Z",
+  "updated_at": "2026-12-24T14:39:28Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/aureuserp/aureuserp/zip/refs/heads/master",

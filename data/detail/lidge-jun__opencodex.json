@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-23T12:07:05Z",
+  "updated_at": "2026-12-24T22:03:40Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "dev",
   "download_url": "https://codeload.github.com/lidge-jun/opencodex/zip/refs/heads/dev",

@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-24T09:17:47Z",
+  "updated_at": "2026-12-25T09:24:48Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "v3",
   "download_url": "https://codeload.github.com/nocobase/nocobase/zip/refs/heads/v3",

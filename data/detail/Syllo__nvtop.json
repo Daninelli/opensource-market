@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 二进制",
   "platform": "github",
-  "updated_at": "2026-12-24T02:53:43Z",
+  "updated_at": "2026-12-25T00:34:09Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/Syllo/nvtop/zip/refs/heads/master",

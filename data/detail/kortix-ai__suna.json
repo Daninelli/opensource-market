@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-24T09:45:04Z",
+  "updated_at": "2026-12-25T10:22:54Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "dev",
   "download_url": "https://codeload.github.com/kortix-ai/suna/zip/refs/heads/dev",

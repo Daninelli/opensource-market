@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-24T09:48:36Z",
+  "updated_at": "2026-12-25T07:39:22Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/fission/fission/zip/refs/heads/main",

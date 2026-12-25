@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-23T20:58:32Z",
+  "updated_at": "2026-12-24T15:13:55Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "dev",
   "download_url": "https://codeload.github.com/blakeblackshear/frigate/zip/refs/heads/dev",
