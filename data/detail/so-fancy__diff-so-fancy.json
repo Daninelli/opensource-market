@@ -16,7 +16,7 @@
   ],
   "deploy_type": "命令行 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-24T19:37:08Z",
+  "updated_at": "2026-12-25T19:30:59Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "next",
   "download_url": "https://codeload.github.com/so-fancy/diff-so-fancy/zip/refs/heads/next",

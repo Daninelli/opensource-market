@@ -17,7 +17,7 @@
   ],
   "deploy_type": "源码",
   "platform": "github",
-  "updated_at": "2026-12-25T10:12:55Z",
+  "updated_at": "2026-12-26T09:46:22Z",
   "added_at": "2026-10-18T09:50:47.976Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/NousResearch/hermes-agent/zip/refs/heads/main",

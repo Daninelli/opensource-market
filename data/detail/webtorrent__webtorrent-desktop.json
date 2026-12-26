@@ -16,7 +16,7 @@
   ],
   "deploy_type": "客户端 / 桌面应用",
   "platform": "github",
-  "updated_at": "2026-12-19T19:48:51Z",
+  "updated_at": "2026-12-25T22:36:14Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/webtorrent/webtorrent-desktop/zip/refs/heads/master",

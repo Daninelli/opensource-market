@@ -15,7 +15,7 @@
   ],
   "deploy_type": "依赖库 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-24T14:24:35Z",
+  "updated_at": "2026-12-25T14:23:01Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/deepset-ai/haystack/zip/refs/heads/main",

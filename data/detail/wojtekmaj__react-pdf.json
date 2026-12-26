@@ -16,7 +16,7 @@
   ],
   "deploy_type": "依赖库",
   "platform": "github",
-  "updated_at": "2026-12-23T11:58:56Z",
+  "updated_at": "2026-12-25T15:53:25Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/wojtekmaj/react-pdf/zip/refs/heads/main",
