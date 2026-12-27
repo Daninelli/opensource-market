@@ -9,7 +9,7 @@
   "subcategory_slug": "automation",
   "license": "MIT",
   "license_category": "open",
-  "archived": false,
+  "archived": true,
   "tech_stack": [
     "Lua",
     "Objective-C",
@@ -39,5 +39,11 @@
   "pin_note": null,
   "submitted_by": null,
   "gitee": null,
-  "changes": []
+  "changes": [
+    {
+      "date": "2026-12-27",
+      "repo": "Hammerspoon/hammerspoon",
+      "type": "archived"
+    }
+  ]
 }

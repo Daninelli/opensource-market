@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署 / 自托管服务",
   "platform": "github",
-  "updated_at": "2026-12-26T08:38:17Z",
+  "updated_at": "2026-12-27T06:35:18Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/KKKKhazix/AIHOT/zip/refs/heads/main",
