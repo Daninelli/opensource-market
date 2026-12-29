@@ -16,7 +16,7 @@
   ],
   "deploy_type": "依赖库 / 命令行",
   "platform": "github",
-  "updated_at": "2026-12-28T11:27:32Z",
+  "updated_at": "2026-12-29T10:31:22Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/WasmEdge/WasmEdge/zip/refs/heads/master",

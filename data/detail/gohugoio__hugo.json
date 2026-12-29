@@ -16,7 +16,7 @@
   ],
   "deploy_type": "二进制 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-28T10:59:55Z",
+  "updated_at": "2026-12-29T10:44:33Z",
   "added_at": "2026-10-19T12:18:42.273Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/gohugoio/hugo/zip/refs/heads/master",

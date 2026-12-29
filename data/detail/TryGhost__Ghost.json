@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-28T05:11:21Z",
+  "updated_at": "2026-12-29T09:38:55Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/TryGhost/Ghost/zip/refs/heads/main",

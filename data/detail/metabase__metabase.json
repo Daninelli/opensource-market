@@ -17,7 +17,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-28T11:27:41Z",
+  "updated_at": "2026-12-29T10:53:48Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/metabase/metabase/zip/refs/heads/master",

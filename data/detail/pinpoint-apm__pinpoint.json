@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-28T09:24:04Z",
+  "updated_at": "2026-12-29T08:59:58Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/pinpoint-apm/pinpoint/zip/refs/heads/master",
