@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker / 树莓派镜像",
   "platform": "github",
-  "updated_at": "2026-12-28T20:52:23Z",
+  "updated_at": "2026-12-30T02:10:54Z",
   "added_at": "2026-10-18T00:20:44+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/pi-hole/pi-hole/zip/refs/heads/master",

@@ -15,7 +15,7 @@
   ],
   "deploy_type": "源码",
   "platform": "github",
-  "updated_at": "2026-12-29T08:22:49Z",
+  "updated_at": "2026-12-30T04:57:44Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/bevyengine/bevy/zip/refs/heads/main",

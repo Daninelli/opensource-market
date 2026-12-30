@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 二进制",
   "platform": "github",
-  "updated_at": "2026-12-29T00:19:15Z",
+  "updated_at": "2026-12-30T09:14:47Z",
   "added_at": "2026-10-19T14:45:00.000Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/haiwen/seafile/zip/refs/heads/master",

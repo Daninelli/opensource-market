@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-29T09:54:15Z",
+  "updated_at": "2026-12-29T14:52:01Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "v2",
   "download_url": "https://codeload.github.com/NginxProxyManager/nginx-proxy-manager/zip/refs/heads/v2",
