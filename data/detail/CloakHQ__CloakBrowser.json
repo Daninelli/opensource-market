@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-27T20:12:29Z",
+  "updated_at": "2026-12-30T20:34:45Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/CloakHQ/CloakBrowser/zip/refs/heads/main",

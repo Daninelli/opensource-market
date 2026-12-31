@@ -1,8 +1,8 @@
 {
   "note": "由 tools/build-changes-feed.mjs 自动生成；只含变动事件，不含状态快照",
-  "generated_at": "2026-12-30T10:45:17.030Z",
+  "generated_at": "2026-12-31T10:54:10.973Z",
   "monitored": 1717,
-  "since": "2026-12-30",
+  "since": "2026-12-31",
   "total": 28,
   "items": [
     {

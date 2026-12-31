@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2026-12-30T09:46:11Z",
+  "updated_at": "2026-12-30T14:32:40Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "develop",
   "download_url": "https://codeload.github.com/Chocobozzz/PeerTube/zip/refs/heads/develop",
