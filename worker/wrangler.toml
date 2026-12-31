@@ -1,0 +1,11 @@
+name = "opensource-market-visits"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+account_id = "dfee9c1e84affaa3528d78b73883f2f6"
+workers_dev = true
+
+# D1：账号下的 opensource 库（b06a3bdf-5282-42dd-b974-b9c50684658a）
+[[d1_databases]]
+binding = "DB"
+database_name = "opensource"
+database_id = "b06a3bdf-5282-42dd-b974-b9c50684658a"

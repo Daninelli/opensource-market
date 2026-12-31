@@ -11,6 +11,7 @@ Desktop.ini
 # 依赖 / 构建产物
 node_modules/
 dist/
+.wrangler/
 
 # Python 缓存（数据抓取脚本产生）
 __pycache__/

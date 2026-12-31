@@ -553,6 +553,7 @@
         if (data.deploy_type) rows.push(["部署方式", escapeHtml(data.deploy_type)]);
         if (data.license) rows.push(["开源协议", escapeHtml(/^NOASSERTION$/i.test(data.license) ? "协议待核" : data.license)]);
         if (data.added_at) rows.push(["收录时间", formatDate(data.added_at)]);
+        rows.push(["本站访问", '<span id="detail-views">–</span>']);
         if (data.submitted_by) {
             rows.push([
                 "贡献者",
@@ -766,6 +767,7 @@
             // 取 8 个日点：累计线跨 7 天，且正好够算 7 个「每日新增」
             data.star = buildStarData(history, repo, 8);
             render(data);
+            if (window.OSMVisits) window.OSMVisits.track("detail", data.repo);
         })
         .catch(function (error) {
             renderError(error.message || "未知错误");
