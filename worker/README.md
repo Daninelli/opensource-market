@@ -70,6 +70,6 @@ wrangler dev --port 8799
 
 ## 注意
 
-- 当前 `workers.dev` 域名在部分网络（如中国大陆直连）无法访问，前端会自动隐藏统计项；如需稳定访问，给 Worker 绑定自定义域名并更新 `assets/visits.js` 的 `API_BASE`。
+- 计数接口使用自定义域名 `https://visits.daninel.xyz`（`daninel.xyz` 托管在同一 Cloudflare 账号，路由见 `wrangler.toml`）。`workers.dev` 域名在部分网络（如中国大陆直连）无法访问，仅作备用；前端在接口不可用时会自动隐藏统计项。
 - 计数为公开端点，没有防刷（只做了 UA 过滤、跨域白名单）。如被刷可在 Cloudflare 控制台加 Rate Limiting 规则。
 - 免费套餐：D1 每天 500 万行读 / 10 万行写，账号存储 5 GB；每次访问约 1~3 行写入。

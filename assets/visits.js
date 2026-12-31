@@ -14,7 +14,7 @@
 (function () {
     "use strict";
 
-    var API_BASE = window.OSM_VISITS_API || "https://opensource-market-visits.1107023983.workers.dev";
+    var API_BASE = window.OSM_VISITS_API || "https://visits.daninel.xyz";
 
     function fmt(n) {
         return typeof n === "number" ? n.toLocaleString("zh-CN") : "–";
