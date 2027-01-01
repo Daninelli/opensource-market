@@ -16,7 +16,7 @@
   ],
   "deploy_type": "前端源码 / Docker 部署",
   "platform": "github",
-  "updated_at": "2026-12-30T18:32:51Z",
+  "updated_at": "2026-12-31T17:20:45Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/joemccann/dillinger/zip/refs/heads/master",

@@ -1,6 +1,6 @@
 {
   "note": "由 tools/track-changes.mjs 自动维护；只追加变动记录，不重新计算历史",
-  "updated_at": "2026-12-27T10:16:56.141Z",
+  "updated_at": "2027-01-01T11:03:20.736Z",
   "events": [
     {
       "date": "2026-12-27",
@@ -5655,7 +5655,7 @@
       "archived": false
     },
     "ZLMediaKit/ZLMediaKit": {
-      "license": "NOASSERTION",
+      "license": "MIT",
       "pinned": false,
       "pin_label": null,
       "archived": false
