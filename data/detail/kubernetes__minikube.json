@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 二进制",
   "platform": "github",
-  "updated_at": "2027-01-01T06:10:22Z",
+  "updated_at": "2027-01-02T00:16:22Z",
   "added_at": "2026-10-19T23:57:19+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/kubernetes/minikube/zip/refs/heads/master",

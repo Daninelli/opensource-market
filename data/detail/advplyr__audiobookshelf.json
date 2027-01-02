@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker",
   "platform": "github",
-  "updated_at": "2027-01-01T00:06:15Z",
+  "updated_at": "2027-01-01T22:25:54Z",
   "added_at": "2026-10-18T12:28:58.583Z",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/advplyr/audiobookshelf/zip/refs/heads/master",

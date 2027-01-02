@@ -18,7 +18,7 @@
   ],
   "deploy_type": "Docker 部署",
   "platform": "github",
-  "updated_at": "2027-01-01T10:24:57Z",
+  "updated_at": "2027-01-02T06:45:05Z",
   "added_at": "2026-10-18T13:53:21+08:00",
   "default_branch": "mealie-next",
   "download_url": "https://codeload.github.com/mealie-recipes/mealie/zip/refs/heads/mealie-next",

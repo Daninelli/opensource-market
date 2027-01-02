@@ -16,7 +16,7 @@
   ],
   "deploy_type": "Docker / 源码安装",
   "platform": "github",
-  "updated_at": "2027-01-01T10:40:15Z",
+  "updated_at": "2027-01-02T10:21:03Z",
   "added_at": "2026-10-18T00:20:44+08:00",
   "default_branch": "dev",
   "download_url": "https://codeload.github.com/home-assistant/core/zip/refs/heads/dev",

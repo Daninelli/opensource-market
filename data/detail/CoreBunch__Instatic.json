@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2027-01-01T02:17:25Z",
+  "updated_at": "2027-01-01T17:35:50Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/CoreBunch/Instatic/zip/refs/heads/main",

@@ -15,7 +15,7 @@
   ],
   "deploy_type": "命令行 / 二进制",
   "platform": "github",
-  "updated_at": "2027-01-01T02:34:34Z",
+  "updated_at": "2027-01-02T02:18:34Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "main",
   "download_url": "https://codeload.github.com/johnkerl/miller/zip/refs/heads/main",

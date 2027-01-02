@@ -15,7 +15,7 @@
   ],
   "deploy_type": "Docker 部署 / 源码",
   "platform": "github",
-  "updated_at": "2026-12-30T14:07:41Z",
+  "updated_at": "2027-01-01T22:41:18Z",
   "added_at": "2026-10-18T00:03:43+08:00",
   "default_branch": "master",
   "download_url": "https://codeload.github.com/hummingbot/hummingbot/zip/refs/heads/master",
